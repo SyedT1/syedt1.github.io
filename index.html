@@ -150,6 +150,7 @@ footer a{color:#9aa1a7;}
 
     <h1 id="news">🔥 News</h1>
     <ul class="dated">
+      <li><em>2026.12</em>: 📄 New preprint on <a href="https://arxiv.org/abs/2612.14333">arXiv</a>: emotion activation steering across languages, including low-resource Bangla and Swahili.</li>
       <li><em>2026.12</em>: 📄 Two new preprints on <a href="https://www.alphaxiv.org/@syed-mohaiminul-hoque">alphaXiv</a>: robust pose estimation for the UPAR Challenge 2027, and implied target identification for HateMirage.</li>
       <li><em>2026</em>: 🎉🎉 Paper on auditing a deterministic agent in language-based economic games accepted as a poster at the <b>Interpreting Agent Behavior (IAB) Workshop, NeurIPS 2026</b>.</li>
       <li><em>2026</em>: 🎉🎉 Paper on adapting Qwen3-VL for astronomy citation linking accepted at <b>WASP 2026</b>, co-located with IJCNLP-AACL 2026.</li>
@@ -164,7 +165,21 @@ footer a{color:#9aa1a7;}
     <h1 id="publications">📝 Publications</h1>
     <p>You can also find my papers on <a href="https://scholar.google.com/citations?user=IvSh1HoAAAAJ">Google Scholar</a>, <a href="https://openreview.net/profile?id=~Syed_Mohaiminul_Hoque1">OpenReview</a> and <a href="https://www.alphaxiv.org/@syed-mohaiminul-hoque">alphaXiv</a>.</p>
 
-    <h2>🤖 Agents and Interpretability</h2>
+    <h2>🤖 Interpretability and Agents</h2>
+
+    <div class="paper-box">
+      <div class="paper-box-image"><div class="badge">arXiv 2026</div><img src="images/emo.png" alt="Overview: emotion vectors from six languages share geometry, Bangla is less coherent, steering transfers across languages with few side effects"></div>
+      <div class="paper-box-text">
+        <p><a href="https://arxiv.org/abs/2612.14333">Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects</a></p>
+        <p>Md Mubtasim Ahasan, Akm Moshiur Rahman Mazumder, Sami Rashid, <b>Syed Mohaiminul Hoque</b>, A K M Mahbubur Rahman, Amin Ahsan Ali</p>
+        <p><i>arXiv preprint arXiv:2612.14333</i>, 2026.</p>
+        <p class="links"><a href="https://arxiv.org/abs/2612.14333">[arXiv]</a> <a href="https://github.com/mubtasimahasan/emotion-activation-steering">[Code]</a></p>
+        <ul><li>Emotion steering vectors transfer across English, Spanish, Chinese, Hindi, Bangla and Swahili without changing the output language. Low-resource languages show weaker coherence, which fine-tuning on Bangla emotional stories improves.</li></ul>
+        <details><summary>📑 Click to see abstract</summary>
+          <p>Large language models represent emotions as linear directions that identify emotions in text and steer generation. Steering activations along these directions controls the emotional tone of model responses, but has been tested mainly in English. Emotion representations are shared across languages, yet whether this shared structure enables cross-lingual steering remains untested, particularly for low-resource languages. We investigate this question across five open-weight models, extracting vectors for 20 emotions from stories written natively in English, Spanish, Chinese, Hindi, Bangla and Swahili. Emotion steering transfers across all tested language pairs without changing the output language: non-native vectors achieve 61-131% of the native steering effect, with English vectors matching or outperforming native vectors on Bangla, Hindi and Swahili text. This transfer accompanies a shared emotion geometry that tracks steering behaviour beyond general semantic alignment. The low-resource languages Bangla and Swahili nevertheless exhibit weaker directional coherence, and Bangla text responds less to steering, a limitation that cross-lingual transfer alone does not overcome. Fine-tuning a model on Bangla emotional stories strengthens both coherence and steering, whereas matched fine-tuning without emotional content does not. At the steering strengths used, emotion vectors preserve knowledge, answer quality and sycophancy, cost little beyond a random push of the same size, and keep refusal intact when combined with a small refusal component. Emotion steering thus transfers across languages, and its strength depends on how well each language is represented.</p>
+        </details>
+      </div>
+    </div>
 
     <div class="paper-box">
       <div class="paper-box-image"><div class="badge">NeurIPS 2026 Workshop</div><img src="images/glee.png" alt="Audit pipeline: strategic decisions, contract enforcement and exposure control over one event trace"></div>
